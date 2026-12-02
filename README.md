@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi, I'm Pedro
 
-<!--
-**error447sec/error447sec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring **SOC Analyst** preparing for the **eJPT**. I learn by building: home labs on Docker and Proxmox, isolated networks, and everything documented.
 
-Here are some ideas to get you started:
+### Now
+- eJPT in progress
+- OverTheWire Bandit: level 27
+- Homelab: Proxmox, Kali Linux, Pi-hole
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tools
+Linux · Bash · Nmap · netcat · tcpdump · Docker · Proxmox · Git
+
+### Find me
+- Blog & writeups: [error447sec.github.io](https://error447sec.github.io)
+- LinkedIn: [Pedro José Hernández Gázquez](https://www.linkedin.com/in/pedro-jose-hernandez-gazquez/)
+- X: [@error447_](https://x.com/error447_)
